@@ -1,5 +1,7 @@
 # Bakery-Website
 
+**Live:** https://noura-saad19.github.io/Bakery-Website/
+
 A static landing page for a bakery, built from the Engage Bakery theme.
 
 The page has a hero, an about section, an offer, a gallery, a blog teaser and a contact block, with a fixed navigation that scrolls between them.
