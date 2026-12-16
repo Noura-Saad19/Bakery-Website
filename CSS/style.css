@@ -13,6 +13,11 @@ body{
     position: fixed;
     right: 0;
     top: 0;
+    /* The bar is fixed, so it needs its own surface: the links used to sit straight
+       on top of whatever scrolled under them. */
+    background-color: #121212;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, .28);
+    z-index: 1030;
 }
 /****************************************************************/
 .item5{
@@ -461,7 +466,7 @@ border-radius: 50%;
     .nav {
         position: absolute;
         height: auto;
-        background-color: rgba(0, 0, 0, .45);
+        background-color: #121212;
         padding-bottom: .4rem;
     }
 
