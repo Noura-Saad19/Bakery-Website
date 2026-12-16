@@ -34,3 +34,7 @@ webfonts/                 the icon font files
 5. Stop the server with Ctrl+C when you are done.
 
 Double-clicking the root `index.html` opens the site too, because the redirect is a relative one. Two parts come from outside: the Alegreya font from Google Fonts and the map iframe, which is loaded over plain `http`, so it shows on `http://localhost` and browsers block it on the `https` live link. Offline, the page still renders, with a fallback font and an empty map box.
+
+**Responsive layout:** the page was laid out for a desktop only. It now fits from a 360px phone up to a wide desktop. The menu was six floated links that wrapped into two columns over the hero, so on small screens it is a centered wrapped row under the logo on a translucent band. The two 50% image/text blocks stack, the three baking items stack, the footer's four floated columns become two and then one, the social row is no longer indented by a hard-coded 630px, the icon badge no longer pokes past the right edge, and the map iframe uses the container width instead of a fixed 700px.
+
+**Map:** the Google Maps embed pointed at `maps.google.co.uk/maps?q=moma+new+york&output=embed`, which no longer renders. It now uses `https://www.google.com/maps?q=MoMA%2C+11+W+53rd+St%2C+New+York&z=15&output=embed` for the same place, and the map loads. Nothing else in the copy, the images or the Bootstrap version changed.
